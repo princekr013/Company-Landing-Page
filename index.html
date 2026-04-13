@@ -1,0 +1,93 @@
+<!--
+Project Title: Company Landing Page
+Name: Prince Kumar
+Date: 2026
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Company Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header / Hero Section -->
+<header>
+    <h1>TechNova Solutions</h1>
+    <p>Your Future, Our Technology</p>
+    <button onclick="openDialog()">Contact Us</button>
+</header>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We are a leading tech company providing innovative digital solutions for businesses worldwide.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-card">
+        <h3>Web Development</h3>
+        <p>Modern and responsive websites.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>App Development</h3>
+        <p>Android & iOS applications.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>AI Solutions</h3>
+        <p>Smart AI-based systems for businesses.</p>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials">
+    <h2>Testimonials</h2>
+
+    <div class="testimonial">
+        <p>"Amazing service and support!"</p>
+        <h4>- Rahul Sharma</h4>
+    </div>
+
+    <div class="testimonial">
+        <p>"Highly recommended company."</p>
+        <h4>- Priya Verma</h4>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Name:</strong> Prince Kumar</p>
+    <p><strong>Email:</strong> ajha4734@gmail.com</p>
+    <p><strong>Phone:</strong> 9798998013</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 TechNova Solutions</p>
+</footer>
+
+<!-- Contact Dialog Box -->
+<div id="dialogBox" class="dialog">
+    <div class="dialog-content">
+        <span onclick="closeDialog()" class="close">&times;</span>
+        <h3>Contact Form</h3>
+        <form>
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea placeholder="Your Message" required></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
